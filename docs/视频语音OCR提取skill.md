@@ -73,7 +73,7 @@ D:\抖音下载神器_V11.0_Compiled\Downloads\历史图形仅供参考不构成
 ```text
 项目根目录/
 ├── docs/
-│   └── B方案_视频语音与画面文字联合提取.md
+│   └── 视频语音OCR提取skill.md
 └── output/
     └── 视频名/
         ├── speech_transcript.txt
@@ -172,7 +172,7 @@ D:\抖音下载神器_V11.0_Compiled\Downloads\历史图形仅供参考不构成
 ## 基本信息
 - 视频文件：
 - 提取时间：
-- 处理方案：B方案（语音 + OCR）
+- 处理方案：视频语音OCR提取skill（语音 + OCR）
 
 ## 一、语音转写
 - ...
